@@ -1,5 +1,6 @@
 import numpy as np
 from src.robot_sim.pose import Pose2D
+from src.robot_sim.vectors import displacement
 
 ## Test for finding funtions beginning with test
 
