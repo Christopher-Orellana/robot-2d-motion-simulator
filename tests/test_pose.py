@@ -23,3 +23,8 @@ def test_heading_unit_length():
     heading = robot.heading_vector()
     length = np.linalg.norm(heading)
     np.testing.assert_allclose(length, 1.0, atol=1e-10)
+
+def test_heading_independent_of_position():
+    np.testing.assert_allclose(Pose2D(0, 0, np.pi / 4).heading_vector(),
+                                Pose2D(3, -2, np.pi / 4).heading_vector(),
+                                atol=1e-10) 
