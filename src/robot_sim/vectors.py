@@ -6,4 +6,10 @@ def displacement(start: np.ndarray, end: np.ndarray) -> np.ndarray:
       displacement array of shape (2,) containing [dx, dy] in meters"""
 
     return end - start
-    
+
+def distance_between(start: np.ndarray, end: np.ndarray) -> float:
+    """ Calculates displacement vector length using a straight
+        line distance in meters with both positions in the same 
+        coordinate frame"""
+    displacement_vec = displacement(start, end)
+    return np.linalg.norm(displacement_vec)
